@@ -1,0 +1,912 @@
+﻿<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services RISA Divine | A Digital Presence & Growth Partner</title>
+
+  <meta name="description"
+    content="RISA Divine services Website Design, Social Media Management, SEO, Digital Advertising, Brand Identity, Website Maintenance, and Analytics. Integrated digital growth solutions." />
+
+  <meta name="keywords"
+    content="website design Pune, SEO agency Pune, digital marketing Maharashtra, graphic design Pune, digital advertising, company registration Pune, business consulting Pune" />
+
+  <meta name="author" content="RISA Divine" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="img/favicon.png" type="image/x-icon" />
+
+  <!-- Google Fonts: Cormorant Garamond & Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/" />
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="css/plugins.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+/* Hide Google Translate top banner */
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame {
+    display: none !important;
+}
+
+/* Remove unwanted top spacing */
+body {
+    top: 0 !important;
+}
+
+/* Hide Google Translate injected top container */
+body > .skiptranslate {
+    display: none !important;
+}
+
+/* ==========================================
+   LANGUAGE DROPDOWN — LOCKED RIGHT, NO JIGGLE
+   ========================================== */
+
+/* Fixed-width pill so it never shifts */
+.navbar-nav .nav-link.dropdown-toggle {
+  border: 1px solid rgba(186, 150, 88, 0.4);
+  border-radius: 50px;
+  padding: 8px 18px !important;
+  min-width: 88px;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.navbar-nav .nav-link.dropdown-toggle:hover,
+.navbar-nav .nav-link.dropdown-toggle:focus,
+.navbar-nav .nav-link.dropdown-toggle.show {
+  background-color: rgba(186, 150, 88, 0.05);
+  border-color: var(--gold, #BA9658);
+}
+
+/* Remove Bootstrap's shifting caret */
+.navbar-nav .nav-link.dropdown-toggle::after {
+  display: none !important;
+}
+
+/* Lock the parent <li> */
+.navbar-nav .nav-item.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Menu opens from RIGHT edge — pinned, no nudging */
+.navbar-nav .dropdown-menu {
+  position: absolute !important;
+  top: 100% !important;
+  left: auto !important;
+  right: 0 !important;
+  margin-top: 8px !important;
+  min-width: 200px;
+  border-radius: 16px !important;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(186, 150, 88, 0.2) !important;
+  overflow: hidden;
+  transform: none !important;
+}
+
+/* Prevent the navbar from reflowing */
+.navbar-collapse {
+  flex-grow: 0;
+}
+</style>
+
+</head>
+
+<body>
+<div class="overflow-hidden">
+  <div class="preloader-bg"></div>
+  <div id="preloader">
+    <div class="preloader-logo-wrapper">
+      <img src="img/logo.png" alt="RISA Divine" class="preloader-logo" style="width: 400px;" />
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <!-- Logo -->
+      <div class="logo-wrapper glass-hover">
+        <a class='logo' href='index.html'>
+          <img src="img/logo-transperentr.png" class="logo-img" alt="RISA Divine" />
+        </a>
+      </div>
+      <button class="mobile-menu-btn d-lg-none" onclick="toggleLuxuryMenu()">
+        <span class="lux-bar bar1 u-style-001"></span>
+        <span class="lux-bar bar2 u-style-001"></span>
+        <span class="lux-bar bar3 u-style-001"></span>
+      </button>
+
+      <!-- MOBILE LUXURY MENU -->
+      <div id="luxuryMenu" class="luxury-offcanvas d-lg-none">
+        <div class="luxury-topbar" style="display: flex; justify-content: space-between; align-items: center; padding: 20px 30px;">
+          <img src="img/logo.png" class="luxury-logo" alt="RISA Logo" style="width: 130px;" />
+        </div>
+
+        <nav class="luxury-nav">
+          
+          <!-- MOBILE LANGUAGE SELECTOR (Moved to Top) -->
+          <div class="lux-lang-wrapper-mobile" style="padding: 0 20px 30px 20px;">
+            <label style="display: block; font-size: 11px; color: #888; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px;">Select Language</label>
+            <div style="position: relative;">
+              <select id="mobile-lang-select" onchange="changeLanguage(this.value)" style="width: 100%; padding: 15px; border: 1px solid rgba(186, 150, 88, 0.4); border-radius: 8px; background: transparent; color: #161614; font-size: 14px; font-weight: 500; outline: none; appearance: none; -webkit-appearance: none; cursor: pointer;">
+                <option value="en">🇬🇧 English</option>
+                <option value="hi">🇮🇳 हिन्दी</option>
+                <option value="mr">🇮🇳 मराठी</option>
+                <option value="gu">🇮🇳 ગુજરાતી</option>
+                <option value="fr">🇫🇷 Français</option>
+                <option value="es">🇪🇸 Español</option>
+                <option value="de">🇩🇪 Deutsch</option>
+                <option value="ar">🇦🇪 العربية</option>
+                <option value="zh-CN">🇨🇳 中文</option>
+              </select>
+              <i class="ti-angle-down" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); color: #BA9658; pointer-events: none;"></i>
+            </div>
+          </div>
+
+          <!-- Navigation Links -->
+          <a class='lux-item active' href='index.html'>Home</a>
+          <div class="lux-divider"></div>
+          <a class='lux-item' href='about.html'>About</a>
+          <div class="lux-divider"></div>
+          <a class='lux-item' href='services.html'>Services</a>
+          <div class="lux-divider"></div>
+          <a class='lux-item' href='Portfolio.html'>Portfolio</a>
+          <div class="lux-divider"></div>
+          <a class='lux-item' href='pricing.html'>Pricing</a>
+          <div class="lux-divider"></div>
+          <a class='lux-item' href='contact.html'>Contact</a>
+        </nav>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="collapse navbar-collapse" id="navbar">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item">
+            <a class='nav-link' href='index.html'>Home</a>
+          </li>
+          <li class="nav-item">
+            <a class='nav-link' href='about.html'>About</a>
+          </li>
+          <li class="nav-item">
+            <a class='nav-link active' href='services.html'>Services</a>
+          </li>
+          <li class="nav-item">
+            <a class='nav-link' href='Portfolio.html'>Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class='nav-link' href='pricing.html'>Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a class='nav-link' href='contact.html'>Contact</a>
+          </li>
+          
+          <!-- DESKTOP LANGUAGE DROPDOWN -->
+          <li class="nav-item dropdown ms-lg-3">
+            <a class="nav-link dropdown-toggle u-style-005" href="#" id="langDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              🌐 <span id="current-lang-text">EN</span> <i class="ti-angle-down" style="font-size: 10px; opacity: 0.7; margin-left: 4px;"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0 u-style-006" aria-labelledby="langDropdown" style="max-height: 300px; overflow-y: auto;">
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('en')">🇬🇧 English</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('hi')">🇮🇳 हिन्दी</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('mr')">🇮🇳 मराठी</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('gu')">🇮🇳 ગુજરાતી</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('fr')">🇫🇷 Français</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('es')">🇪🇸 Español</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('de')">🇩🇪 Deutsch</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('ar')">🇦🇪 العربية</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('zh-CN')">🇨🇳 中文</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <br><br><br>
+
+  <!-- Intro -->
+ <section class="section-padding u-style-066">
+  <!-- Animated background layers -->
+  <div class="expertise-bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="bg-sweep"></div>
+    <div class="bg-particles" id="bgParticles"></div>
+  </div>
+
+  <div class="container text-center expertise-content" data-aos="fade-up">
+    <div class="section-subtitle gold-gradient-text">OUR EXPERTISE</div>
+    <div class="section-title mb-3 u-style-067">
+      More Than Digital Services. <br>A Connected Approach to Growth.
+    </div>
+    <p class="mx-auto u-style-068">
+      Your digital presence is made up of many touchpoints. Your website, brand identity, social media, search visibility and advertising all contribute to how people experience your business. We bring these elements together through solutions designed around your business goals.
+    </p>
+  </div>
+</section>
+
+<style>
+  /* ==========================================
+     EXPERTISE SECTION — ANIMATED PREMIUM BG
+     ========================================== */
+  .u-style-066 {
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 20% 0%, #fffdf8 0%, #ffffff 45%, #fdfaf4 100%);
+    isolation: isolate;
+  }
+
+  .expertise-content {
+    position: relative;
+    z-index: 3;
+  }
+
+  .bg-grid {
+    position: absolute;
+    inset: -2px;
+    background-image:
+      linear-gradient(rgba(186, 150, 88, 0.09) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(186, 150, 88, 0.09) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at 50% 40%, #000 35%, transparent 80%);
+    -webkit-mask-image: radial-gradient(ellipse at 50% 40%, #000 35%, transparent 80%);
+    animation: gridDrift 22s linear infinite;
+  }
+  @keyframes gridDrift {
+    0%   { background-position: 0 0, 0 0; }
+    100% { background-position: 56px 56px, 56px 56px; }
+  }
+
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(70px);
+    opacity: 0.55;
+    will-change: transform;
+  }
+  .orb-1 {
+    width: 420px; height: 420px;
+    top: -120px; left: -80px;
+    background: radial-gradient(circle, rgba(186,150,88,0.55), rgba(186,150,88,0) 70%);
+    animation: orbFloat1 18s ease-in-out infinite;
+  }
+  .orb-2 {
+    width: 520px; height: 520px;
+    bottom: -180px; right: -120px;
+    background: radial-gradient(circle, rgba(212,175,110,0.45), rgba(212,175,110,0) 70%);
+    animation: orbFloat2 24s ease-in-out infinite;
+  }
+  .orb-3 {
+    width: 300px; height: 300px;
+    top: 40%; left: 55%;
+    background: radial-gradient(circle, rgba(150,112,54,0.30), rgba(150,112,54,0) 70%);
+    animation: orbFloat3 20s ease-in-out infinite;
+  }
+  @keyframes orbFloat1 {
+    0%,100% { transform: translate(0,0) scale(1); }
+    50%     { transform: translate(60px,40px) scale(1.15); }
+  }
+  @keyframes orbFloat2 {
+    0%,100% { transform: translate(0,0) scale(1); }
+    50%     { transform: translate(-70px,-50px) scale(1.1); }
+  }
+  @keyframes orbFloat3 {
+    0%,100% { transform: translate(0,0) scale(1); }
+    50%     { transform: translate(-40px,30px) scale(1.2); }
+  }
+
+  .bg-sweep {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg,
+      transparent 30%,
+      rgba(255,255,255,0.65) 48%,
+      rgba(186,150,88,0.12) 52%,
+      transparent 70%);
+    transform: translateX(-100%);
+    animation: sweep 9s ease-in-out infinite;
+    pointer-events: none;
+  }
+  @keyframes sweep {
+    0%   { transform: translateX(-100%); }
+    55%  { transform: translateX(100%); }
+    100% { transform: translateX(100%); }
+  }
+
+  .bg-particles {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .bg-particles .particle {
+    position: absolute;
+    width: 4px; height: 4px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #d4af6e, rgba(186,150,88,0));
+    opacity: 0;
+    animation: particleRise linear infinite;
+  }
+  @keyframes particleRise {
+    0%   { transform: translateY(0) scale(0.6); opacity: 0; }
+    15%  { opacity: 0.9; }
+    85%  { opacity: 0.6; }
+    100% { transform: translateY(-140px) scale(1.2); opacity: 0; }
+  }
+
+  .u-style-066 .gold-gradient-text {
+    background: linear-gradient(135deg, #BA9658, #967036, #d4af6e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+    letter-spacing: 3px;
+    font-size: 13px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  .u-style-067 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(28px, 4vw, 46px);
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #161614;
+  }
+  .u-style-067 br { display: none; }
+  @media (min-width: 768px) { .u-style-067 br { display: block; } }
+
+  .u-style-068 {
+    max-width: 760px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    color: #5a564e;
+    font-weight: 400;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bg-grid, .orb, .bg-sweep, .bg-particles .particle { animation: none !important; }
+    .bg-sweep { display: none; }
+  }
+</style>
+
+<script>
+  // Generate floating gold particles
+  (function () {
+    const container = document.getElementById('bgParticles');
+    if (!container) return;
+    const COUNT = 26;
+    for (let i = 0; i < COUNT; i++) {
+      const p = document.createElement('span');
+      p.className = 'particle';
+      p.style.left = Math.random() * 100 + '%';
+      p.style.top = Math.random() * 100 + '%';
+      p.style.animationDuration = (6 + Math.random() * 8) + 's';
+      p.style.animationDelay = (Math.random() * 8) + 's';
+      const size = 2 + Math.random() * 4;
+      p.style.width = size + 'px';
+      p.style.height = size + 'px';
+      container.appendChild(p);
+    }
+  })();
+</script>
+
+  <!-- Services Detailed Grid -->
+  <section class="section-padding u-style-020">
+    <div class="container">
+
+      <!-- 01. Website Design & Development -->
+      <div class="service-page-block" data-aos="fade-up" id="website-design" >
+        <div class="spb-header">
+          <div class="spb-icon"><i class="fas fa-laptop-code"></i></div>
+          <div>
+            <span class="spb-headline">A website that makes the right first impression.</span>
+            <h3 class="spb-title">Website Design & Development</h3>
+          </div>
+        </div>
+        <div class="spb-story">
+          Thoughtfully designed, responsive websites that communicate your value, create a seamless visitor experience and make it easier for potential customers to connect with you.
+        </div>
+        <div class="spb-footer">
+          <span class="spb-cta-text">Ready to upgrade your digital headquarters?</span>
+          <a href="contact.html" class="spb-btn">Explore Website Solutions</a>
+        </div>
+      </div>
+
+      <!-- 02. Social Media Management -->
+      <div class="service-page-block" data-aos="fade-up" data-aos-delay="100" id="social-media">
+        <div class="spb-header">
+          <div class="spb-icon"><i class="fas fa-share-alt"></i></div>
+          <div>
+            <span class="spb-headline">Make every interaction count.</span>
+            <h3 class="spb-title">Social Media Management</h3>
+          </div>
+        </div>
+        <div class="spb-story">
+          Build a consistent and recognisable social presence through strategic content, creative communication and meaningful audience engagement.
+        </div>
+        <div class="spb-footer">
+          <span class="spb-cta-text">Build a community around your brand.</span>
+          <a href="contact.html" class="spb-btn">Strengthen My Social Presence</a>
+        </div>
+      </div>
+
+      <!-- 03. SEO & Online Visibility -->
+      <div class="service-page-block" data-aos="fade-up" data-aos-delay="200" id="seo-online-visibility">
+        <div class="spb-header">
+          <div class="spb-icon"><i class="fas fa-search"></i></div>
+          <div>
+            <span class="spb-headline">Be where your audience is looking.</span>
+            <h3 class="spb-title">SEO & Online Visibility</h3>
+          </div>
+        </div>
+        <div class="spb-story">
+          Improve how your business appears in relevant search results through thoughtful SEO strategies, website optimisation and search-focused content.
+        </div>
+        <div class="spb-footer">
+          <span class="spb-cta-text">Get discovered by your ideal audience.</span>
+          <a href="contact.html" class="spb-btn">Improve My Online Visibility</a>
+        </div>
+      </div>
+
+      <!-- 04. Digital Advertising & Lead Generation -->
+      <div class="service-page-block" data-aos="fade-up" data-aos-delay="300" id="digital-advertising">
+        <div class="spb-header">
+          <div class="spb-icon"><i class="fas fa-bullseye"></i></div>
+          <div>
+            <span class="spb-headline">Turn attention into opportunity.</span>
+            <h3 class="spb-title">Digital Advertising & Lead Generation</h3>
+          </div>
+        </div>
+        <div class="spb-story">
+          Reach relevant audiences through strategically planned digital campaigns designed to attract interest, generate enquiries and support your business objectives.
+        </div>
+        <div class="spb-footer">
+          <span class="spb-cta-text">Stop wasting ad spend. Start generating leads.</span>
+          <a href="contact.html" class="spb-btn">Explore Digital Campaigns</a>
+        </div>
+      </div>
+
+      <!-- 05. Brand Identity & Creative Design -->
+      <div class="service-page-block" data-aos="fade-up" data-aos-delay="400" id="brand-identity">
+        <div class="spb-header">
+          <div class="spb-icon"><i class="fas fa-palette"></i></div>
+          <div>
+            <span class="spb-headline">Create a brand people recognise and remember.</span>
+            <h3 class="spb-title">Brand Identity & Creative Design</h3>
+          </div>
+        </div>
+        <div class="spb-story">
+          Develop a distinctive visual identity and consistent brand communication that expresses your business personality across digital touchpoints.
+        </div>
+        <div class="spb-footer">
+          <span class="spb-cta-text">Create a visual identity that builds trust.</span>
+          <a href="contact.html" class="spb-btn">Build My Brand Identity</a>
+        </div>
+      </div>
+
+      <!-- 06. Website Maintenance & Support -->
+      <div class="service-page-block" data-aos="fade-up" data-aos-delay="500" id="website-maintenance">
+        <div class="spb-header">
+          <div class="spb-icon"><i class="fas fa-tools"></i></div>
+          <div>
+            <span class="spb-headline">Keep your digital foundation performing.</span>
+            <h3 class="spb-title">Website Maintenance & Support</h3>
+          </div>
+        </div>
+        <div class="spb-story">
+          Maintain your website through agreed updates, technical support and ongoing care to help keep your online presence current and functional.
+        </div>
+        <div class="spb-footer">
+          <span class="spb-cta-text">Sleep easy knowing your site is secure.</span>
+          <a href="contact.html" class="spb-btn">Explore Website Support</a>
+        </div>
+      </div>
+
+      <!-- 07. Analytics & Conversion Optimisation -->
+      <div class="service-page-block" data-aos="fade-up" data-aos-delay="600" id="analytics-optimisation">
+        <div class="spb-header">
+          <div class="spb-icon"><i class="fas fa-chart-bar"></i></div>
+          <div>
+            <span class="spb-headline">Understand what works. Discover what could work better.</span>
+            <h3 class="spb-title">Analytics & Conversion Optimisation</h3>
+          </div>
+        </div>
+        <div class="spb-story">
+          Gain a clearer understanding of visitor behaviour, identify opportunities for improvement and refine the journey from website visit to enquiry.
+        </div>
+        <div class="spb-footer">
+          <span class="spb-cta-text">Turn more visitors into actual enquiries.</span>
+          <a href="contact.html" class="spb-btn">Improve My Website Performance</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-padding bg-img bg-fixed" data-overlay-dark="8" data-background="img/bg.jpg">
+    <div class="container text-center" data-aos="fade-up">
+      <div class="section-title text-white mb-3 u-style-021">
+        Need Help Choosing? <span class="gold-gradient-texty">Let's Discuss.</span>
+      </div>
+      <p class="text-white mb-4 u-style-069">
+        Not sure which service fits your business goals? We'll guide you to the right solution.
+      </p>
+      <div class="butn-dark u-style-030">
+        <a href="contact.html"><span>Help Me Choose</span></a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="row">
+        <!-- LOGO & SOCIALS -->
+        <div class="col-md-3" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="0">
+          <div class="footer-column text-center">
+            <img src="img/footer.png" alt="RISA Divine Logo" class="footer-logo" />
+            <p class="footer-desc">
+              RISA Divine<br />
+              A Digital Presence & Growth Partner
+            </p>
+            <p class="footer-desc" style="font-size: 13px; line-height: 1.7; margin-bottom: 25px;">
+              Bringing strategy, creativity and digital expertise together to help businesses build meaningful online connections and move forward with confidence.
+            </p>
+            
+            <div class="footer-socials">
+              <a href="https://www.facebook.com/profile.php?id=61586965581881#" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://www.instagram.com/risa_Divine_spectrum/?fbclid=IwY2xjawVX7w1leHRuA2FlbQIxMQBwZG9mBGJyaWQRMU9UaHB6UFZieGI0dFRxZHNzcnRjBmFwcF9pZAEwAAEf1l5541sycXoZqTUy8B5yFEzDfQAxOje3cf5hXNPniXq1EwHGI_jJcI14Amk_aem_2fURrd_4amCzF3puL54Waw" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/company/risa-Divine/about/?viewAsMember=true" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://wa.me/919005302005" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="col-md-3" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="150">
+          <div class="footer-column footer-explore">
+            <h3 class="footer-title">Quick Links</h3>
+            <ul class="footer-explore-list list-unstyled">
+              <li><a href='index.html'>Home</a></li>
+              <li><a href='about.html'>About Us</a></li>
+              <li><a href='services.html'>Services</a></li>
+              <li><a href='Portfolio.html'>Portfolio</a></li>
+              <li><a href='process.html'>Our Process</a></li>
+              <li><a href='contact.html'>Contact</a></li>
+              <li><a href='termsandconditions.html'>Terms & Conditions</a></li>
+              <li><a href='privacypolicy.html'>Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SERVICES -->
+        <div class="col-md-3" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="250">
+          <div class="footer-column footer-explore">
+            <h3 class="footer-title">Core Services</h3>
+            <ul class="footer-explore-list list-unstyled">
+              <li><a href='services.html#website-design'>Website Design</a></li>
+              <li><a href='services.html#social-media'>Social Media Management</a></li>
+              <li><a href='services.html#seo-online-visibility'>SEO & Online Visibility</a></li>
+              <li><a href='services.html#digital-advertising'>Digital Advertising</a></li>
+              <li><a href='services.html#brand-identity'>Brand Identity</a></li>
+              <li><a href='services.html#website-maintenance'>Website Maintenance</a></li>
+              <li><a href='services.html#analytics-optimisation'>Analytics & Optimisation</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- CONTACT & CTA -->
+        <div class="col-md-3" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="350">
+          <div class="footer-column footer-explore">
+            <h3 class="footer-title">Contact</h3>
+            <ul class="footer-explore-list list-unstyled">
+              <li>
+                <a href="tel:+919005302005">
+                  <i class="ti-mobile contact-icon"></i> +91 9005 30 2005
+                </a>
+              </li>
+             <li>
+                <a href="tel:+91916916005">
+                  <i class="ti-mobile contact-icon"></i> +91 9169 16 6005
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.me/919005302005" target="_blank">
+                  <i class="fa-brands fa-whatsapp contact-icon"></i> WhatsApp
+                </a>
+              </li>
+              <li>
+                <a href="mailto:info@risaDivine.com">
+                  <i class="ti-email contact-icon"></i> info@risaDivine.com
+                </a>
+              </li>
+            </ul>
+
+            <div class="footer-cta" style="margin-top: 25px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 20px;">
+              <p style="color: #BA9658; font-size: 13px; margin-bottom: 10px; font-weight: 600;">Have a Project in Mind?</p>
+              <a href="contact.html" class="footer-cta-link" style="color: #fff; text-decoration: none; font-size: 15px; font-family: 'Cormorant Garamond', serif; font-style: italic; transition: color 0.3s ease;">
+                Let's Talk →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="450">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="footer-bottom-copy-right" style="color: white; margin-bottom: 0;">
+            &copy; RISA Divine. All Rights Reserved.
+          </p>
+        </div>
+        <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+          <p class="footer-closing-line" style="color: #BA9658; font-family: 'Cormorant Garamond', serif; font-size: 16px; font-style: italic; margin-bottom: 0; opacity: 0.8;">
+            Your Vision. Our Digital Expertise.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+/* ==========================================
+   PREMIUM FOOTER STYLES
+   ========================================== */
+
+.footer {
+  background-color: #161614;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding-top: 80px;
+}
+
+.footer-logo {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.footer-desc {
+  color: #888;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.footer-socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #BA9658;
+  font-size: 16px;
+  text-decoration: none;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.footer-socials a:hover {
+  background: #BA9658;
+  color: #0a0a0a;
+  border-color: #BA9658;
+  transform: translateY(-4px) scale(1.1);
+  box-shadow: 0 10px 20px rgba(186, 150, 88, 0.3);
+}
+
+.footer-title {
+  color: #fff;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.footer-explore-list li {
+  margin-bottom: 12px;
+}
+
+.footer-explore-list a {
+  color: #888;
+  font-size: 14px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.footer-explore-list a:hover {
+  color: #BA9658;
+  transform: translateX(5px);
+}
+
+.contact-icon {
+  color: #BA9658;
+  margin-right: 10px;
+  font-size: 15px;
+}
+
+.footer-cta-link:hover {
+  color: #BA9658 !important;
+}
+
+.footer-bottom {
+  margin-top: 60px;
+  padding: 25px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-bottom-copy-right {
+  color: #555;
+  font-size: 13px;
+  margin: 0;
+}
+</style>
+
+<!-- ==========================================
+     GOOGLE TRANSLATE (RELIABLE COOKIE METHOD)
+     ========================================== -->
+<script type="text/javascript">
+  function changeLanguage(lang_code) {
+    if (lang_code === 'en') {
+      document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+      document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=" + window.location.hostname;
+    } else {
+      document.cookie = "googtrans=/en/" + lang_code + "; path=/";
+      document.cookie = "googtrans=/en/" + lang_code + "; path=/; domain=" + window.location.hostname;
+    }
+    localStorage.setItem('selected_language', lang_code);
+    window.location.reload();
+  }
+</script>
+
+<!-- Google Translate Core Script -->
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'en',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+</script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<div id="google_translate_element" style="display:none;"></div>
+
+<!-- DYNAMIC LANGUAGE BUTTON TEXT -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var selectedLang = localStorage.getItem('selected_language') || 'en';
+    
+    var langTextMap = {
+      'en': 'EN',
+      'hi': 'हिन्दी',
+      'mr': 'मराठी',
+      'gu': 'ગુજરાતી',
+      'fr': 'Français',
+      'es': 'Español',
+      'de': 'Deutsch',
+      'ar': 'العربية',
+      'zh-CN': '中文'
+    };
+
+    var langDisplay = document.getElementById('current-lang-text');
+    if (langDisplay && langTextMap[selectedLang]) {
+      langDisplay.innerText = langTextMap[selectedLang];
+    }
+
+    var mobileSelect = document.getElementById('mobile-lang-select');
+    if (mobileSelect) {
+      mobileSelect.value = selectedLang;
+    }
+  });
+</script>
+
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="js/jquery-migrate-3.5.0.min.js"></script>
+<script src="js/modernizr-2.6.2.min.js"></script>
+<script src="js/imagesloaded.pkgd.min.js"></script>
+<script src="js/jquery.isotope.v3.0.2.js"></script>
+<script src="js/pace.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/scrollIt.min.js"></script>
+<script src="js/jquery.waypoints.min.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/jquery.stellar.min.js"></script>
+<script src="js/jquery.magnific-popup.js"></script>
+<script src="js/YouTubePopUp.js"></script>
+<script src="js/select2.js"></script>
+<script src="js/datepicker.js"></script>
+<script src="js/smooth-scroll.min.js"></script>
+<script src="js/custom.js"></script>
+
+<script>
+  window.addEventListener("load", function () {
+    setTimeout(() => document.body.classList.add("preloader-done"), 2000);
+  });
+
+  $(document).ready(function () {
+    $(".bg-img").each(function () {
+      var bg = $(this).attr("data-background");
+      if (bg) $(this).css("background-image", "url(" + bg + ")");
+    });
+  });
+
+  function toggleLuxuryMenu() {
+    document.getElementById("luxuryMenu").classList.toggle("show");
+    document.querySelector(".mobile-menu-btn").classList.toggle("open");
+  }
+  function closeLuxuryMenu() {
+    document.getElementById("luxuryMenu").classList.remove("show");
+    document.querySelector(".mobile-menu-btn").classList.remove("open");
+  }
+  function openEnquiryPopup() {
+    const popup = document.getElementById("enquiryPopup");
+    const box = popup.querySelector(".enquiry-popup-content");
+    popup.style.display = "flex";
+    box.classList.remove("close-anim");
+  }
+  function closeEnquiryPopup() {
+    const popup = document.getElementById("enquiryPopup");
+    const box = popup.querySelector(".enquiry-popup-content");
+    box.classList.add("close-anim");
+    setTimeout(() => {
+      popup.style.display = "none";
+      box.classList.remove("close-anim");
+    }, 350);
+  }
+  document.querySelectorAll(".lux-dropdown-btn").forEach(btn => {
+    btn.addEventListener("click", function () {
+      this.parentElement.classList.toggle("open");
+    });
+  });
+</script>
+
+<!-- Enquiry Popup -->
+<div class="enquiry-popup" id="enquiryPopup">
+  <div class="enquiry-popup-overlay" onclick="closeEnquiryPopup()"></div>
+  <div class="enquiry-popup-content">
+    <span class="enquiry-close u-style-045" onclick="closeEnquiryPopup()">&times;</span>
+    <h2 class="popup-title">Enquire Now</h2>
+    <form class="popup-form" action="send_enquiry.php" method="POST">
+      <div class="form-group"><label>Name*</label><input type="text" name="name" required /></div>
+      <div class="form-group"><label>E-Mail ID*</label><input type="email" name="email" required /></div>
+      <div class="form-group"><label>Contact Number*</label><input type="tel" name="mobile" required /></div>
+      <div class="form-group"><label>Message*</label><textarea name="message" rows="2" required></textarea></div>
+      <div class="submit-wrapper text-center">
+        <button type="submit" class="enquiry-submit-btn">Submit</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({ once: true, offset: 120, easing: "ease-in-out", duration: 1000 });</script>
+
+</body>
+</html>

@@ -1,0 +1,1049 @@
+﻿<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pricing RISA Divine | Transparent Growth Plans</title>
+
+  <meta name="description"
+    content="Transparent planning estimates for RISA Divine's digital presence and growth solutions. View pricing for Website Design, SEO, Social Media, Digital Advertising, and more." />
+
+  <meta name="keywords"
+    content="RISA Divine pricing, digital agency pricing Pune, website design cost, SEO packages, digital advertising pricing, brand identity cost" />
+
+  <meta name="author" content="RISA Divine" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="img/favicon.png" type="image/x-icon" />
+
+  <!-- Google Fonts: Cormorant Garamond & Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/" />
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="css/plugins.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  
+  <style>
+/* Hide Google Translate top banner */
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame {
+    display: none !important;
+}
+
+/* Remove unwanted top spacing */
+body {
+    top: 0 !important;
+}
+
+/* Hide Google Translate injected top container */
+body > .skiptranslate {
+    display: none !important;
+}
+
+/* ==========================================
+   LANGUAGE DROPDOWN — LOCKED RIGHT, NO JIGGLE
+   ========================================== */
+
+/* Fixed-width pill so it never shifts */
+.navbar-nav .nav-link.dropdown-toggle {
+  border: 1px solid rgba(186, 150, 88, 0.4);
+  border-radius: 50px;
+  padding: 8px 18px !important;
+  min-width: 88px;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.navbar-nav .nav-link.dropdown-toggle:hover,
+.navbar-nav .nav-link.dropdown-toggle:focus,
+.navbar-nav .nav-link.dropdown-toggle.show {
+  background-color: rgba(186, 150, 88, 0.05);
+  border-color: var(--gold, #BA9658);
+}
+
+/* Remove Bootstrap's shifting caret */
+.navbar-nav .nav-link.dropdown-toggle::after {
+  display: none !important;
+}
+
+/* Lock the parent <li> */
+.navbar-nav .nav-item.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Menu opens from RIGHT edge — pinned, no nudging */
+.navbar-nav .dropdown-menu {
+  position: absolute !important;
+  top: 100% !important;
+  left: auto !important;
+  right: 0 !important;
+  margin-top: 8px !important;
+  min-width: 200px;
+  border-radius: 16px !important;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(186, 150, 88, 0.2) !important;
+  overflow: hidden;
+  transform: none !important;
+}
+
+/* Prevent the navbar from reflowing */
+.navbar-collapse {
+  flex-grow: 0;
+}
+
+/* ==========================================
+   NEW VERTICAL PREMIUM PRICING CARDS
+   ========================================== */
+
+.pricing-list-section {
+  padding-top: 50px;
+  padding-bottom: 100px;
+  position: relative;
+}
+
+/* Grid Layout for Vertical Cards */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+@media (min-width: 768px) {
+  .pricing-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .pricing-grid {
+    grid-template-columns: repeat(3, 1fr);
+    position: relative;
+  }
+  
+  /* This invisible ghost card forces the 7th card to center */
+  .pricing-grid::after {
+    content: "";
+    display: block;
+    height: 100%;
+    visibility: hidden;
+  }
+  
+  /* Ensure the last card doesn't stretch */
+  .pricing-card:nth-child(7) {
+    grid-column: span 1;
+  }
+}
+
+/* Base Card Styling */
+.pricing-card {
+  position: relative;
+  background: linear-gradient(145deg, #ffffff 0%, #fdfbf7 100%);
+  border: 1px solid rgba(186, 150, 88, 0.2);
+  border-radius: 16px;
+  padding: 35px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  z-index: 1;
+}
+
+/* Gradient Background Sweep Animation */
+.pricing-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(135deg, rgba(186, 150, 88, 0.05) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: -1;
+}
+
+/* Top Gold Accent Bar */
+.pricing-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #BA9658, #d4b67a);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+/* Hover Animations */
+.pricing-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(186, 150, 88, 0.15), 0 0 0 1px rgba(186, 150, 88, 0.3);
+  border-color: rgba(186, 150, 88, 0.5);
+}
+
+.pricing-card:hover::before {
+  opacity: 1;
+}
+
+.pricing-card:hover::after {
+  transform: scaleX(1);
+}
+
+/* Card Content Styling */
+.card-icon-wrapper {
+  width: 50px;
+  height: 50px;
+  background: rgba(186, 150, 88, 0.1);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  transition: transform 0.4s ease;
+}
+
+.pricing-card:hover .card-icon-wrapper {
+  transform: scale(1.1) rotate(5deg);
+  background: rgba(186, 150, 88, 0.2);
+}
+
+.card-icon-wrapper svg {
+  width: 24px;
+  height: 24px;
+  stroke: #BA9658;
+  stroke-width: 2;
+  fill: none;
+}
+
+.pricing-service-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.pricing-service-desc {
+  color: #333333;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.pricing-clarification {
+  display: block;
+  background: rgba(0, 0, 0, 0.03);
+  border-left: 3px solid #BA9658;
+  padding: 10px 15px;
+  border-radius: 0 8px 8px 0;
+  color: #000000;
+  font-size: 12px;
+  font-style: italic;
+  font-weight: 500;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+/* Price Section */
+.pricing-price-block {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  padding-top: 20px;
+  margin-bottom: 20px;
+}
+
+.pricing-amount {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #000000;
+  line-height: 1;
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.currency-symbol {
+  font-size: inherit;
+  font-weight: inherit;
+  color: #BA9658;
+}
+
+.price-subtext {
+  font-family: 'Manrope', sans-serif;
+  font-size: 12px;
+  color: #555555;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 5px;
+  display: block;
+}
+
+/* CTA Button */
+.pricing-cta-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background: #000000;
+  color: #ffffff;
+  border: 1px solid #000000;
+  padding: 15px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.pricing-cta-btn:hover {
+  background: #BA9658;
+  border-color: #BA9658;
+  color: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(186, 150, 88, 0.3);
+}
+
+/* Note Box */
+.pricing-note-box {
+  grid-column: 1 / -1;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px dashed rgba(186, 150, 88, 0.4);
+  border-radius: 12px;
+  padding: 30px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.pricing-note-box p {
+  color: #b3b3b3;
+  font-size: 14.5px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.pricing-note-box strong {
+  color: #BA9658;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 767px) {
+  .pricing-card {
+    padding: 30px 25px;
+  }
+  .pricing-amount {
+    font-size: 32px;
+  }
+}
+</style>
+
+</head>
+
+<body>
+<div class="overflow-hidden">
+  <div class="preloader-bg"></div>
+  <div id="preloader">
+    <div class="preloader-logo-wrapper">
+      <img src="img/logo.png" alt="RISA Divine" class="preloader-logo" style="width: 400px;" />
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <!-- Logo -->
+      <div class="logo-wrapper glass-hover">
+        <a class='logo' href='index.html'>
+          <img src="img/logo-transperentr.png" class="logo-img" alt="RISA Divine" />
+        </a>
+      </div>
+      <button class="mobile-menu-btn d-lg-none" onclick="toggleLuxuryMenu()">
+        <span class="lux-bar bar1 u-style-001"></span>
+        <span class="lux-bar bar2 u-style-001"></span>
+        <span class="lux-bar bar3 u-style-001"></span>
+      </button>
+
+      <!-- MOBILE LUXURY MENU -->
+      <div id="luxuryMenu" class="luxury-offcanvas d-lg-none">
+        <div class="luxury-topbar" style="display: flex; justify-content: space-between; align-items: center; padding: 20px 30px;">
+          <img src="img/logo.png" class="luxury-logo" alt="RISA Logo" style="width: 130px;" />
+        </div>
+
+        <nav class="luxury-nav">
+          
+          <!-- MOBILE LANGUAGE SELECTOR (Moved to Top) -->
+          <div class="lux-lang-wrapper-mobile" style="padding: 0 20px 30px 20px;">
+            <label style="display: block; font-size: 11px; color: #888; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px;">Select Language</label>
+            <div style="position: relative;">
+              <select id="mobile-lang-select" onchange="changeLanguage(this.value)" style="width: 100%; padding: 15px; border: 1px solid rgba(186, 150, 88, 0.4); border-radius: 8px; background: transparent; color: #161614; font-size: 14px; font-weight: 500; outline: none; appearance: none; -webkit-appearance: none; cursor: pointer;">
+                <option value="en">🇬🇧 English</option>
+                <option value="hi">🇮🇳 हिन्दी</option>
+                <option value="mr">🇮🇳 मराठी</option>
+                <option value="gu">🇮🇳 ગુજરાતી</option>
+                <option value="fr">🇫🇷 Français</option>
+                <option value="es">🇪🇸 Español</option>
+                <option value="de">🇩🇪 Deutsch</option>
+                <option value="ar">🇦🇪 العربية</option>
+                <option value="zh-CN">🇨🇳 中文</option>
+              </select>
+              <i class="ti-angle-down" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); color: #BA9658; pointer-events: none;"></i>
+            </div>
+          </div>
+
+          <!-- Navigation Links -->
+          <a class='lux-item active' href='index.html'>Home</a>
+          <div class="lux-divider"></div>
+          <a class='lux-item' href='about.html'>About</a>
+          <div class="lux-divider"></div>
+          <a class='lux-item' href='services.html'>Services</a>
+          <div class="lux-divider"></div>
+          <a class='lux-item' href='Portfolio.html'>Portfolio</a>
+          <div class="lux-divider"></div>
+          <a class='lux-item' href='pricing.html'>Pricing</a>
+          <div class="lux-divider"></div>
+          <a class='lux-item' href='contact.html'>Contact</a>
+        </nav>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="collapse navbar-collapse" id="navbar">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item">
+            <a class='nav-link' href='index.html'>Home</a>
+          </li>
+          <li class="nav-item">
+            <a class='nav-link' href='about.html'>About</a>
+          </li>
+          <li class="nav-item">
+            <a class='nav-link' href='services.html'>Services</a>
+          </li>
+          <li class="nav-item">
+            <a class='nav-link' href='Portfolio.html'>Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class='nav-link active' href='pricing.html'>Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a class='nav-link' href='contact.html'>Contact</a>
+          </li>
+          
+          <!-- DESKTOP LANGUAGE DROPDOWN -->
+          <li class="nav-item dropdown ms-lg-3">
+            <a class="nav-link dropdown-toggle u-style-005" href="#" id="langDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              🌐 <span id="current-lang-text">EN</span> <i class="ti-angle-down" style="font-size: 10px; opacity: 0.7; margin-left: 4px;"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0 u-style-006" aria-labelledby="langDropdown" style="max-height: 300px; overflow-y: auto;">
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('en')">🇬🇧 English</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('hi')">🇮🇳 हिन्दी</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('mr')">🇮🇳 मराठी</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('gu')">🇮🇳 ગુજરાતી</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('fr')">🇫🇷 Français</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('es')">🇪🇸 Español</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('de')">🇩🇪 Deutsch</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('ar')">🇦🇪 العربية</a></li>
+              <li><a class="dropdown-item u-style-007" href="javascript:void(0)" onclick="changeLanguage('zh-CN')">🇨🇳 中文</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <br><br><br>
+
+  <!-- Pricing List Section -->
+  <section class="pricing-list-section">
+    <div class="container pricing-list-container">
+      
+      <div class="row justify-content-center text-center mb-5" data-aos="fade-up">
+        <div class="col-lg-8">
+          <div class="section-subtitle gold-gradient-text">Investment</div>
+          <div class="section-title mb-3 u-style-067">Core Service Estimates</div>
+          <p class="u-style-072">The following ranges are early planning estimates, not verified quotations. Scope varies based on complexity, integrations, and content requirements.</p>
+        </div>
+      </div>
+
+      <!-- NEW VERTICAL GRID -->
+      <div class="pricing-grid">
+        
+        <!-- 1. Website Design & Development -->
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+          <div>
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            </div>
+            <h3 class="pricing-service-title">Website Design & Development</h3>
+            <p class="pricing-service-desc">A professional, clear website that helps visitors understand the business and enquire.</p>
+            <div class="pricing-clarification">Depends on pages, complexity, integrations, content and functionality.</div>
+          </div>
+          
+          <div class="pricing-price-block">
+            <div class="pricing-amount">
+              <span class="currency-symbol">₹</span>15k - <span class="currency-symbol">₹</span>75k+
+            </div>
+            <span class="price-subtext">Starting estimates</span>
+          </div>
+          
+          <a href="javascript:void(0)" class="pricing-cta-btn" onclick="enquireWhatsApp('Website Design & Development')">
+            Request a Quote
+          </a>
+        </div>
+
+        <!-- 2. Social Media Management -->
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="150">
+          <div>
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </div>
+            <h3 class="pricing-service-title">Social Media Management</h3>
+            <p class="pricing-service-desc">Consistent, relevant content that supports brand awareness and engagement.</p>
+            <div class="pricing-clarification">Define platform count, post/reel/story quantities, publishing and reporting.</div>
+          </div>
+          
+          <div class="pricing-price-block">
+            <div class="pricing-amount">
+              <span class="currency-symbol">₹</span>12k - <span class="currency-symbol">₹</span>45k
+            </div>
+            <span class="price-subtext">Per month</span>
+          </div>
+          
+          <a href="javascript:void(0)" class="pricing-cta-btn" onclick="enquireWhatsApp('Social Media Management')">
+            Plan My Social Media
+          </a>
+        </div>
+
+        <!-- 3. SEO & Online Visibility -->
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="200">
+          <div>
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </div>
+            <h3 class="pricing-service-title">SEO & Online Visibility</h3>
+            <p class="pricing-service-desc">Help relevant customers discover the business through search.</p>
+            <div class="pricing-clarification">No guaranteed rankings; agree deliverables and reporting.</div>
+          </div>
+          
+          <div class="pricing-price-block">
+            <div class="pricing-amount">
+              <span class="currency-symbol">₹</span>8k - <span class="currency-symbol">₹</span>50k
+            </div>
+            <span class="price-subtext">Audit or monthly</span>
+          </div>
+          
+          <a href="javascript:void(0)" class="pricing-cta-btn" onclick="enquireWhatsApp('SEO & Online Visibility')">
+            Request an SEO Review
+          </a>
+        </div>
+
+        <!-- 4. Digital Advertising & Lead Gen -->
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="250">
+          <div>
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+            </div>
+            <h3 class="pricing-service-title">Digital Advertising & Lead Gen</h3>
+            <p class="pricing-service-desc">Reach defined audiences and create measurable opportunities through campaigns.</p>
+            <div class="pricing-clarification">Client's ad budget is separate. Minimum management fee applies.</div>
+          </div>
+          
+          <div class="pricing-price-block">
+            <div class="pricing-amount">
+              <span class="currency-symbol">₹</span>15k - <span class="currency-symbol">₹</span>30k
+            </div>
+            <span class="price-subtext">Per month (mgmt fee)</span>
+          </div>
+          
+          <a href="javascript:void(0)" class="pricing-cta-btn" onclick="enquireWhatsApp('Digital Advertising')">
+            Discuss My Campaign
+          </a>
+        </div>
+
+        <!-- 5. Brand Identity & Creative Design -->
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+          <div>
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+            </div>
+            <h3 class="pricing-service-title">Brand Identity & Creative Design</h3>
+            <p class="pricing-service-desc">Build a recognisable, consistent brand across digital touchpoints.</p>
+            <div class="pricing-clarification">Specify concepts, revisions, variants, source files and templates.</div>
+          </div>
+          
+          <div class="pricing-price-block">
+            <div class="pricing-amount">
+              <span class="currency-symbol">₹</span>15k - <span class="currency-symbol">₹</span>65k
+            </div>
+            <span class="price-subtext">One-time project</span>
+          </div>
+          
+          <a href="javascript:void(0)" class="pricing-cta-btn" onclick="enquireWhatsApp('Brand Identity')">
+            Build My Brand Identity
+          </a>
+        </div>
+
+        <!-- 6. Website Maintenance & Support -->
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="350">
+          <div>
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+            </div>
+            <h3 class="pricing-service-title">Website Maintenance & Support</h3>
+            <p class="pricing-service-desc">Keep the website updated and supported within an agreed scope.</p>
+            <div class="pricing-clarification">Specify support hours, response expectations and additional-work rules.</div>
+          </div>
+          
+          <div class="pricing-price-block">
+            <div class="pricing-amount">
+              <span class="currency-symbol">₹</span>3k - <span class="currency-symbol">₹</span>18k
+            </div>
+            <span class="price-subtext">Per month</span>
+          </div>
+          
+          <a href="javascript:void(0)" class="pricing-cta-btn" onclick="enquireWhatsApp('Website Maintenance')">
+            Protect My Website
+          </a>
+        </div>
+
+        <!-- 7. Analytics & Conversion Optimisation (Centered) -->
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="400">
+          <div>
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+            </div>
+            <h3 class="pricing-service-title">Analytics & Conversion Optimisation</h3>
+            <p class="pricing-service-desc">Understand visitor behaviour and improve the journey from visit to enquiry.</p>
+            <div class="pricing-clarification">Depends on analytics access, tracking and scope of improvements.</div>
+          </div>
+          
+          <div class="pricing-price-block">
+            <div class="pricing-amount">
+              <span class="currency-symbol">₹</span>10k - <span class="currency-symbol">₹</span>40k
+            </div>
+            <span class="price-subtext">Setup or monthly</span>
+          </div>
+          
+          <a href="javascript:void(0)" class="pricing-cta-btn" onclick="enquireWhatsApp('Analytics & Optimisation')">
+            Improve My Results
+          </a>
+        </div>
+
+        <!-- Custom Quote Note (Spans full width) -->
+        <div class="pricing-note-box" data-aos="fade-up" data-aos-delay="450">
+          <p style="color: #000000;"><strong>Note:</strong> All projects require a customized proposal based on your specific goals. Use <strong>Request a Quote</strong> when the scope varies significantly. We will confirm delivery cost, margin, payment milestones, and revision allowances before starting.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="row">
+        <!-- LOGO & SOCIALS -->
+        <div class="col-md-3" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="0">
+          <div class="footer-column text-center">
+            <img src="img/footer.png" alt="RISA Divine Logo" class="footer-logo" />
+            <p class="footer-desc">
+              RISA Divine<br />
+              A Digital Presence & Growth Partner
+            </p>
+            <p class="footer-desc" style="font-size: 13px; line-height: 1.7; margin-bottom: 25px;">
+              Bringing strategy, creativity and digital expertise together to help businesses build meaningful online connections and move forward with confidence.
+            </p>
+            
+            <div class="footer-socials">
+              <a href="https://www.facebook.com/profile.php?id=61586965581881#" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://www.instagram.com/risa_Divine_spectrum/?fbclid=IwY2xjawVX7w1leHRuA2FlbQIxMQBwZG9mBGJyaWQRMU9UaHB6UFZieGI0dFRxZHNzcnRjBmFwcF9pZAEwAAEf1l5541sycXoZqTUy8B5yFEzDfQAxOje3cf5hXNPniXq1EwHGI_jJcI14Amk_aem_2fURrd_4amCzF3puL54Waw" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/company/risa-Divine/about/?viewAsMember=true" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://wa.me/919005302005" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="col-md-3" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="150">
+          <div class="footer-column footer-explore">
+            <h3 class="footer-title">Quick Links</h3>
+            <ul class="footer-explore-list list-unstyled">
+              <li><a href='index.html'>Home</a></li>
+              <li><a href='about.html'>About Us</a></li>
+              <li><a href='services.html'>Services</a></li>
+              <li><a href='Portfolio.html'>Portfolio</a></li>
+              <li><a href='process.html'>Our Process</a></li>
+              <li><a href='contact.html'>Contact</a></li>
+              <li><a href='termsandconditions.html'>Terms & Conditions</a></li>
+              <li><a href='privacypolicy.html'>Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SERVICES -->
+        <div class="col-md-3" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="250">
+          <div class="footer-column footer-explore">
+            <h3 class="footer-title">Core Services</h3>
+            <ul class="footer-explore-list list-unstyled">
+              <li><a href='services.html#website-design'>Website Design</a></li>
+              <li><a href='services.html#social-media'>Social Media Management</a></li>
+              <li><a href='services.html#seo-online-visibility'>SEO & Online Visibility</a></li>
+              <li><a href='services.html#digital-advertising'>Digital Advertising</a></li>
+              <li><a href='services.html#brand-identity'>Brand Identity</a></li>
+              <li><a href='services.html#website-maintenance'>Website Maintenance</a></li>
+              <li><a href='services.html#analytics-optimisation'>Analytics & Optimisation</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- CONTACT & CTA -->
+        <div class="col-md-3" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="350">
+          <div class="footer-column footer-explore">
+            <h3 class="footer-title">Contact</h3>
+            <ul class="footer-explore-list list-unstyled">
+              <li>
+                <a href="tel:+919005302005">
+                  <i class="ti-mobile contact-icon"></i> +91 9005 30 2005
+                </a>
+              </li>
+             <li>
+                <a href="tel:+91916916005">
+                  <i class="ti-mobile contact-icon"></i> +91 9169 16 6005
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.me/919005302005" target="_blank">
+                  <i class="fa-brands fa-whatsapp contact-icon"></i> WhatsApp
+                </a>
+              </li>
+              <li>
+                <a href="mailto:info@risaDivine.com">
+                  <i class="ti-email contact-icon"></i> info@risaDivine.com
+                </a>
+              </li>
+            </ul>
+
+            <!-- NEW FOOTER CTA -->
+            <div class="footer-cta" style="margin-top: 25px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 20px;">
+              <p style="color: #BA9658; font-size: 13px; margin-bottom: 10px; font-weight: 600;">Have a Project in Mind?</p>
+              <a href="contact.html" class="footer-cta-link" style="color: #fff; text-decoration: none; font-size: 15px; font-family: 'Cormorant Garamond', serif; font-style: italic; transition: color 0.3s ease;">
+                Let's Talk →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COPYRIGHT & CLOSING LINE -->
+  <div class="footer-bottom" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="450">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="footer-bottom-copy-right" style="color: white; margin-bottom: 0;">
+            &copy; RISA Divine. All Rights Reserved.
+          </p>
+        </div>
+        <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+          <p class="footer-closing-line" style="color: #BA9658; font-family: 'Cormorant Garamond', serif; font-size: 16px; font-style: italic; margin-bottom: 0; opacity: 0.8;">
+            Your Vision. Our Digital Expertise.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+/* ==========================================
+   PREMIUM FOOTER STYLES
+   ========================================== */
+
+.footer {
+  background-color: #161614;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding-top: 80px;
+}
+
+.footer-logo {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.footer-desc {
+  color: #888;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* --- Social Icons Below Logo --- */
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.footer-socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #BA9658;
+  font-size: 16px;
+  text-decoration: none;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Social Icon Hover Magic */
+.footer-socials a:hover {
+  background: #BA9658;
+  color: #0a0a0a;
+  border-color: #BA9658;
+  transform: translateY(-4px) scale(1.1);
+  box-shadow: 0 10px 20px rgba(186, 150, 88, 0.3);
+}
+
+/* --- Footer Links --- */
+.footer-title {
+  color: #fff;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.footer-explore-list li {
+  margin-bottom: 12px;
+}
+
+.footer-explore-list a {
+  color: #888;
+  font-size: 14px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.footer-explore-list a:hover {
+  color: #BA9658;
+  transform: translateX(5px);
+}
+
+/* Contact Icons */
+.contact-icon {
+  color: #BA9658;
+  margin-right: 10px;
+  font-size: 15px;
+}
+
+/* Footer CTA Link Hover */
+.footer-cta-link:hover {
+  color: #BA9658 !important;
+}
+
+/* --- Footer Bottom (Copyright) --- */
+.footer-bottom {
+  margin-top: 60px;
+  padding: 25px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-bottom-copy-right {
+  color: #555;
+  font-size: 13px;
+  margin: 0;
+}
+</style>
+
+<!-- ==========================================
+     GOOGLE TRANSLATE (RELIABLE COOKIE METHOD)
+     ========================================== -->
+<script type="text/javascript">
+  function changeLanguage(lang_code) {
+    if (lang_code === 'en') {
+      document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+      document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=" + window.location.hostname;
+    } else {
+      document.cookie = "googtrans=/en/" + lang_code + "; path=/";
+      document.cookie = "googtrans=/en/" + lang_code + "; path=/; domain=" + window.location.hostname;
+    }
+    localStorage.setItem('selected_language', lang_code);
+    window.location.reload();
+  }
+</script>
+
+<!-- Google Translate Core Script -->
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'en',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+</script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<div id="google_translate_element" style="display:none;"></div>
+
+<!-- DYNAMIC CURRENCY & LANGUAGE LOGIC -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var selectedLang = localStorage.getItem('selected_language') || 'en';
+    var currencySymbol = '₹';
+
+    if (selectedLang === 'en' || selectedLang === 'hi' || selectedLang === 'mr' || selectedLang === 'gu') {
+      currencySymbol = '₹'; 
+    } else if (selectedLang === 'fr' || selectedLang === 'es' || selectedLang === 'de') {
+      currencySymbol = '€'; 
+    } else if (selectedLang === 'ar') {
+      currencySymbol = 'د.إ'; 
+    } else if (selectedLang === 'zh-CN') {
+      currencySymbol = '¥'; 
+    }
+
+    var symbols = document.querySelectorAll('.currency-symbol');
+    symbols.forEach(function(symbol) {
+      symbol.innerText = currencySymbol;
+    });
+
+    var langTextMap = {
+      'en': 'EN', 'hi': 'हिन्दी', 'mr': 'मराठी', 'gu': 'ગુજરાતી',
+      'fr': 'Français', 'es': 'Español', 'de': 'Deutsch', 'ar': 'العربية', 'zh-CN': '中文'
+    };
+
+    var langDisplay = document.getElementById('current-lang-text');
+    if (langDisplay && langTextMap[selectedLang]) {
+      langDisplay.innerText = langTextMap[selectedLang];
+    }
+
+    var mobileSelect = document.getElementById('mobile-lang-select');
+    if (mobileSelect) {
+      mobileSelect.value = selectedLang;
+    }
+  });
+</script>
+
+<script>
+  /* ========== WhatsApp enquire ========== */
+  const WHATSAPP_NUMBER = "919005302005";
+  const BUSINESS_NAME   = "RISA Divine";
+
+  function enquireWhatsApp(serviceName) {
+    const now = new Date();
+    const dateStr = now.toLocaleDateString("en-IN", {
+      weekday: "long", day: "2-digit", month: "long", year: "numeric"
+    });
+    const timeStr = now.toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit" });
+
+    const message =
+      `Hello ${BUSINESS_NAME} 👋\n\n` +
+      `I'm interested in the *${serviceName}* service.\n\n` +
+      `📋 Service: ${serviceName}\n` +
+      `📅 Date: ${dateStr}\n` +
+      `🕒 Time: ${timeStr}\n\n` +
+      `Please share more details and a customized quote.`;
+
+    window.open(
+      `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,
+      "_blank"
+    );
+  }
+</script>
+
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="js/jquery-migrate-3.5.0.min.js"></script>
+<script src="js/modernizr-2.6.2.min.js"></script>
+<script src="js/imagesloaded.pkgd.min.js"></script>
+<script src="js/jquery.isotope.v3.0.2.js"></script>
+<script src="js/pace.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/scrollIt.min.js"></script>
+<script src="js/jquery.waypoints.min.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/jquery.stellar.min.js"></script>
+<script src="js/jquery.magnific-popup.js"></script>
+<script src="js/YouTubePopUp.js"></script>
+<script src="js/select2.js"></script>
+<script src="js/datepicker.js"></script>
+<script src="js/smooth-scroll.min.js"></script>
+<script src="js/custom.js"></script>
+
+<script>
+  window.addEventListener("load", function () {
+    setTimeout(() => document.body.classList.add("preloader-done"), 2000);
+  });
+
+  function toggleLuxuryMenu() {
+    document.getElementById("luxuryMenu").classList.toggle("show");
+    document.querySelector(".mobile-menu-btn").classList.toggle("open");
+  }
+  function closeLuxuryMenu() {
+    document.getElementById("luxuryMenu").classList.remove("show");
+    document.querySelector(".mobile-menu-btn").classList.remove("open");
+  }
+  function openEnquiryPopup() {
+    const popup = document.getElementById("enquiryPopup");
+    const box = popup.querySelector(".enquiry-popup-content");
+    popup.style.display = "flex";
+    box.classList.remove("close-anim");
+  }
+  function closeEnquiryPopup() {
+    const popup = document.getElementById("enquiryPopup");
+    const box = popup.querySelector(".enquiry-popup-content");
+    box.classList.add("close-anim");
+    setTimeout(() => {
+      popup.style.display = "none";
+      box.classList.remove("close-anim");
+    }, 350);
+  }
+  document.querySelectorAll(".lux-dropdown-btn").forEach(btn => {
+    btn.addEventListener("click", function () {
+      this.parentElement.classList.toggle("open");
+    });
+  });
+</script>
+
+<!-- Enquiry Popup -->
+<div class="enquiry-popup" id="enquiryPopup">
+  <div class="enquiry-popup-overlay" onclick="closeEnquiryPopup()"></div>
+  <div class="enquiry-popup-content">
+    <span class="enquiry-close u-style-045" onclick="closeEnquiryPopup()">&times;</span>
+    <h2 class="popup-title">Enquire Now</h2>
+    <form class="popup-form" action="send_enquiry.php" method="POST">
+      <div class="form-group"><label>Name*</label><input type="text" name="name" required /></div>
+      <div class="form-group"><label>E-Mail ID*</label><input type="email" name="email" required /></div>
+      <div class="form-group"><label>Contact Number*</label><input type="tel" name="mobile" required /></div>
+      <div class="form-group"><label>Message*</label><textarea name="message" rows="2" required></textarea></div>
+      <div class="submit-wrapper text-center">
+        <button type="submit" class="enquiry-submit-btn">Submit</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({ once: true, offset: 120, easing: "ease-in-out", duration: 1000 });</script>
+
+</body>
+</html>
